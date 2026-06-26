@@ -1,0 +1,189 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-06-26",
+  "categories": [
+    {
+      "id": "messaging",
+      "name": "Mesajlaşma",
+      "icon": "💬"
+    },
+    {
+      "id": "social",
+      "name": "Sosyal Medya",
+      "icon": "📱"
+    },
+    {
+      "id": "music",
+      "name": "Müzik",
+      "icon": "🎵"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "icon": "🎬"
+    },
+    {
+      "id": "productivity",
+      "name": "Verimlilik",
+      "icon": "⚡"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "description": "WhatsApp Web — mesajlarınızı PC'den yönetin",
+      "category": "messaging",
+      "url": "https://web.whatsapp.com",
+      "icon": "💬",
+      "color": "#25D366",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "description": "Telegram Web — hızlı ve güvenli mesajlaşma",
+      "category": "messaging",
+      "url": "https://web.telegram.org",
+      "icon": "✈️",
+      "color": "#2AABEE",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "description": "Instagram — fotoğraf ve hikayeler",
+      "category": "social",
+      "url": "https://www.instagram.com",
+      "icon": "📸",
+      "color": "#E1306C",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "description": "Threads — Instagram'ın metin platformu",
+      "category": "social",
+      "url": "https://www.threads.net",
+      "icon": "🧵",
+      "color": "#FFFFFF",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter / X",
+      "description": "X — dünyanın nabzını tutun",
+      "category": "social",
+      "url": "https://x.com",
+      "icon": "🐦",
+      "color": "#1DA1F2",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "description": "Reddit — internet'in ön sayfası",
+      "category": "social",
+      "url": "https://www.reddit.com",
+      "icon": "🤖",
+      "color": "#FF4500",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "description": "Spotify Web — müzik dinleyin",
+      "category": "music",
+      "url": "https://open.spotify.com",
+      "icon": "🎵",
+      "color": "#1DB954",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "ytmusic",
+      "name": "YouTube Music",
+      "description": "YouTube Music — milyonlarca şarkı",
+      "category": "music",
+      "url": "https://music.youtube.com",
+      "icon": "🎧",
+      "color": "#FF0000",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": "Discord — oyun ve topluluk sohbeti",
+      "category": "social",
+      "url": "https://discord.com/login",
+      "icon": "🎮",
+      "color": "#5865F2",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "description": "Twitch — canlı yayın izleyin",
+      "category": "video",
+      "url": "https://www.twitch.tv",
+      "icon": "🟣",
+      "color": "#9146FF",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "description": "Kick — özgür canlı yayın platformu",
+      "category": "video",
+      "url": "https://kick.com",
+      "icon": "🟢",
+      "color": "#53FC18",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "description": "Netflix — dizi ve filmler",
+      "category": "video",
+      "url": "https://www.netflix.com",
+      "icon": "🎬",
+      "color": "#E50914",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "id": "tvplus",
+      "name": "TV+",
+      "description": "TV+ — yerli dizi ve filmler",
+      "category": "video",
+      "url": "https://www.tvplus.com.tr",
+      "icon": "📺",
+      "color": "#FF6B00",
+      "type": "webview",
+      "author": "community",
+      "version": "1.0.0"
+    }
+  ]
+}
